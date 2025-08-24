@@ -1,0 +1,75 @@
+/* Apocalypse Theme */
+
+body {
+    background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background: #222;
+    color: #ff4e4e;
+    padding: 1rem;
+    text-align: center;
+    letter-spacing: 2px;
+    box-shadow: 0 2px 8px #000a;
+}
+
+a {
+    color: #ffb347;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #ff4e4e;
+}
+
+button, input[type="submit"] {
+    background: #444;
+    color: #ffb347;
+    border: 1px solid #ff4e4e;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #ff4e4e;
+    color: #fff;
+}
+
+main, section, article {
+    background: #232323cc;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px #000c;
+    max-width: 800px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ff4e4e;
+    text-shadow: 1px 1px 4px #000a;
+}
+
+code, pre {
+    background: #181818;
+    color: #ffb347;
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    font-family: 'Fira Mono', 'Consolas', monospace;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    background: #222;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff4e4e;
+    border-radius: 5px;
+}
